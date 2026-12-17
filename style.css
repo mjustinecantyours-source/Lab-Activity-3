@@ -8,14 +8,15 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #eaf6f6;
-    color: #173b49;
+    background-color: #eee7df;
+    color: #302426;
 }
+
 
 /* HEADER */
 header {
-    background: #063b50;
-    color: #f4f8f5;
+    background: #171719;
+    color: #f5eae3;
     padding: 25px 8%;
     text-align: center;
 }
@@ -29,15 +30,16 @@ header {
 
 .logo span,
 footer span {
-    color: #50d6d0;
+    color: #c17b80;
 }
 
 .tagline {
     font-size: 11px;
     letter-spacing: 4px;
     margin: 8px 0 25px;
-    color: #b9e5e5;
+    color: #c7aaa5;
 }
+
 
 /* NAVIGATION */
 nav ul {
@@ -48,20 +50,21 @@ nav ul {
 }
 
 nav a {
-    color: #f5ffff;
+    color: #f5eae3;
     text-decoration: none;
     font-size: 14px;
     transition: 0.3s;
 }
 
 nav a:hover {
-    color: #50d6d0;
+    color: #d18b8e;
 }
+
 
 /* HOME SECTION */
 .hero {
-    background: #0b5267;
-    color: #f5ffff;
+    background: #4a101c;
+    color: #f5eae3;
     min-height: 520px;
     padding: 70px 10%;
     display: flex;
@@ -76,7 +79,7 @@ nav a:hover {
 
 .small-title,
 .section-label {
-    color: #66e0d8;
+    color: #d39b83;
     font-size: 12px;
     letter-spacing: 3px;
     font-weight: bold;
@@ -94,11 +97,11 @@ nav a:hover {
 .about h2 span,
 .gallery h2 span,
 .contact h2 span {
-    color: #55d9d1;
+    color: #d18b8e;
 }
 
 .hero-content > p:not(.small-title) {
-    color: #d3eeee;
+    color: #e2cbc5;
     line-height: 1.8;
     max-width: 400px;
     margin-bottom: 30px;
@@ -106,7 +109,7 @@ nav a:hover {
 
 .main-btn {
     display: inline-block;
-    background: #23aaa9;
+    background: #a43d4b;
     color: white;
     padding: 14px 23px;
     text-decoration: none;
@@ -116,7 +119,7 @@ nav a:hover {
 }
 
 .main-btn:hover {
-    background: #087d8d;
+    background: #c17b80;
     transform: translateY(-3px);
 }
 
@@ -128,14 +131,16 @@ nav a:hover {
     width: 100%;
     height: 350px;
     object-fit: cover;
-    border: 8px solid #318c94;
-    box-shadow: 12px 12px 0 #063b50;
+    border: 8px solid #79323d;
+    box-shadow: 12px 12px 0 #241419;
 }
+
 
 /* ABOUT SECTION */
 .about {
     padding: 85px 10%;
     text-align: center;
+    background: #eee7df;
 }
 
 .about h2,
@@ -153,10 +158,10 @@ nav a:hover {
 }
 
 .about article {
-    background: #ffffff;
+    background: #fffaf5;
     padding: 30px;
-    border-left: 4px solid #21a6aa;
-    box-shadow: 0 5px 15px #c5dddd;
+    border-left: 4px solid #8e2638;
+    box-shadow: 0 5px 15px #d6c7bd;
     transition: 0.3s;
 }
 
@@ -166,20 +171,21 @@ nav a:hover {
 
 .about article h3 {
     font-family: Georgia, serif;
-    color: #087d8d;
+    color: #812c3b;
     margin-bottom: 15px;
 }
 
 .about article p {
     font-size: 14px;
     line-height: 1.8;
-    color: #55717b;
+    color: #69565a;
 }
+
 
 /* GALLERY SECTION */
 .gallery {
-    background: #063b50;
-    color: #f5ffff;
+    background: #211719;
+    color: #f5eae3;
     padding: 85px 10%;
     text-align: center;
 }
@@ -189,7 +195,7 @@ nav a:hover {
 }
 
 .gallery-intro {
-    color: #b9dfe1;
+    color: #cbb6b1;
     margin-bottom: 40px;
 }
 
@@ -200,9 +206,9 @@ nav a:hover {
 }
 
 .gallery figure {
-    background: #e7f5f3;
+    background: #eee3d9;
     padding: 10px;
-    color: #063b50;
+    color: #4a101c;
     overflow: hidden;
 }
 
@@ -224,6 +230,7 @@ nav a:hover {
     font-weight: bold;
 }
 
+
 /* CONTACT SECTION */
 .contact {
     padding: 85px 10%;
@@ -231,6 +238,7 @@ nav a:hover {
     justify-content: space-between;
     gap: 60px;
     align-items: center;
+    background: #eee7df;
 }
 
 .contact-info,
@@ -246,13 +254,13 @@ nav a:hover {
 
 .contact-info > p:last-child {
     line-height: 1.8;
-    color: #55717b;
+    color: #69565a;
 }
 
 .contact form {
-    background: #ffffff;
+    background: #fffaf5;
     padding: 30px;
-    box-shadow: 0 5px 20px #c5dddd;
+    box-shadow: 0 5px 20px #d6c7bd;
 }
 
 .contact label {
@@ -260,21 +268,22 @@ nav a:hover {
     margin: 12px 0 8px;
     font-size: 13px;
     font-weight: bold;
+    color: #4a101c;
 }
 
 .contact input,
 .contact textarea {
     width: 100%;
     padding: 13px;
-    border: 1px solid #b7d7d9;
-    background: #f7ffff;
+    border: 1px solid #d4bdb6;
+    background: #fffdfb;
     font-family: Arial, sans-serif;
     outline: none;
 }
 
 .contact input:focus,
 .contact textarea:focus {
-    border-color: #159b9e;
+    border-color: #8e2638;
 }
 
 .contact textarea {
@@ -288,7 +297,7 @@ nav a:hover {
 }
 
 .form-buttons button {
-    background: #07546a;
+    background: #4a101c;
     color: white;
     border: none;
     padding: 13px 20px;
@@ -297,17 +306,18 @@ nav a:hover {
 }
 
 .form-buttons button:hover {
-    background: #159b9e;
+    background: #a43d4b;
 }
 
 .form-buttons .reset-btn {
-    background: #79aeb3;
+    background: #94716d;
 }
+
 
 /* FOOTER */
 footer {
-    background: #032b3b;
-    color: #eaf6f6;
+    background: #171719;
+    color: #f5eae3;
     text-align: center;
     padding: 35px 15px;
 }
@@ -321,13 +331,14 @@ footer h2 {
 footer p {
     font-size: 13px;
     line-height: 2;
-    color: #b9dfe1;
+    color: #c7aaa5;
 }
 
 .copyright {
     margin-top: 15px;
     font-size: 11px;
 }
+
 
 /* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
@@ -395,4 +406,3 @@ footer p {
         font-size: 38px;
     }
 }
-
