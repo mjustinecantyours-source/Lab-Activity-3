@@ -1,1 +1,399 @@
 
+/* GENERAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf6f6;
+    color: #173b49;
+}
+
+/* HEADER */
+header {
+    background: #063b50;
+    color: #f4f8f5;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span,
+footer span {
+    color: #50d6d0;
+}
+
+.tagline {
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin: 8px 0 25px;
+    color: #b9e5e5;
+}
+
+/* NAVIGATION */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+nav a {
+    color: #f5ffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #50d6d0;
+}
+
+/* HOME SECTION */
+.hero {
+    background: #0b5267;
+    color: #f5ffff;
+    min-height: 520px;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.small-title,
+.section-label {
+    color: #66e0d8;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span,
+.about h2 span,
+.gallery h2 span,
+.contact h2 span {
+    color: #55d9d1;
+}
+
+.hero-content > p:not(.small-title) {
+    color: #d3eeee;
+    line-height: 1.8;
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #23aaa9;
+    color: white;
+    padding: 14px 23px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #087d8d;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border: 8px solid #318c94;
+    box-shadow: 12px 12px 0 #063b50;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.about h2,
+.gallery h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.about article {
+    background: #ffffff;
+    padding: 30px;
+    border-left: 4px solid #21a6aa;
+    box-shadow: 0 5px 15px #c5dddd;
+    transition: 0.3s;
+}
+
+.about article:hover {
+    transform: translateY(-7px);
+}
+
+.about article h3 {
+    font-family: Georgia, serif;
+    color: #087d8d;
+    margin-bottom: 15px;
+}
+
+.about article p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #55717b;
+}
+
+/* GALLERY SECTION */
+.gallery {
+    background: #063b50;
+    color: #f5ffff;
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.gallery h2 {
+    margin-bottom: 12px;
+}
+
+.gallery-intro {
+    color: #b9dfe1;
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery figure {
+    background: #e7f5f3;
+    padding: 10px;
+    color: #063b50;
+    overflow: hidden;
+}
+
+.gallery figure img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.gallery figure:hover img {
+    transform: scale(1.06);
+}
+
+.gallery figcaption {
+    padding: 15px 5px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 85px 10%;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    align-items: center;
+}
+
+.contact-info,
+.contact form {
+    flex: 1;
+}
+
+.contact h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.contact-info > p:last-child {
+    line-height: 1.8;
+    color: #55717b;
+}
+
+.contact form {
+    background: #ffffff;
+    padding: 30px;
+    box-shadow: 0 5px 20px #c5dddd;
+}
+
+.contact label {
+    display: block;
+    margin: 12px 0 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #b7d7d9;
+    background: #f7ffff;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #159b9e;
+}
+
+.contact textarea {
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    background: #07546a;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-buttons button:hover {
+    background: #159b9e;
+}
+
+.form-buttons .reset-btn {
+    background: #79aeb3;
+}
+
+/* FOOTER */
+footer {
+    background: #032b3b;
+    color: #eaf6f6;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 2;
+    color: #b9dfe1;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 11px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    nav ul {
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact {
+        flex-direction: column;
+        padding: 60px 7%;
+    }
+
+    .contact-info,
+    .contact form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav ul {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about h2,
+    .gallery h2 {
+        font-size: 30px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
